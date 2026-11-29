@@ -1981,3 +1981,40 @@ button {
     transition-duration: .01ms !important;
   }
 }
+
+.spotify-albums {
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto;
+  color: #ffffff;
+}
+
+.spotify-albums h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.spotify-albums > p {
+  margin-bottom: 35px;
+  opacity: 0.8;
+}
+
+.spotify-albums .album {
+  margin-bottom: 35px;
+}
+
+.spotify-albums .album h2 {
+  margin-bottom: 5px;
+}
+
+.spotify-albums .album p {
+  margin-top: 0;
+  margin-bottom: 15px;
+  opacity: 0.75;
+}
+
+.spotify-albums iframe {
+  display: block;
+  border: none;
+  border-radius: 12px;
+}
